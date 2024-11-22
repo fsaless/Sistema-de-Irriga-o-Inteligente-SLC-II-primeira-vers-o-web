@@ -1,0 +1,174 @@
+
+
+@font-face {
+    font-family: 'mariposa';
+    src: url('../fonts/TT\ Chocolates\ Trial\ Light.otf') format('opentype')/*, url('../fonts/Mariposa.ttf') format('truetype')*/;
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+
+body {
+    padding: 0;
+    margin: 0;
+   
+    
+
+}
+
+
+
+#filter-section {
+   
+    /* Centraliza o contêiner na página */
+   
+    padding: 4px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Centraliza os itens dentro do contêiner */
+    gap: 40px;
+    /* Reduz o espaçamento entre os itens */
+    background-color: #86b721;
+}
+
+
+#filter-section input[type="date"] {
+    padding: 5px;
+    font-size: 1em;
+}
+
+#filter-section button {
+    padding: 3px 10px;
+    margin-left: 15px;
+    font-size: 1em;
+    background-color: #bcbcbc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 10px;
+}
+
+#filter-section button:hover {
+    background-color: #45a049;
+}
+
+#div-grafico {
+    font-size: 25px;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    padding-top: 10px;
+}
+
+#div-grafico2 {
+    font-size: 25px;
+    padding-left: 30px;
+    padding-top: 50px;
+    padding-bottom: 70px;
+    padding-top: 78px;
+    
+}
+
+#start-date {
+    border-radius: 10px;
+    border: none;
+
+}
+
+#end-date {
+    border-radius: 10px;
+    border: none;
+
+}
+
+#date-filter-form {
+    margin: 0;
+
+}
+
+#div-grafico h1 {
+    color: #86b721;
+    box-shadow: #727a72;
+    font-family: 'mariposa', Times, serif;
+    font-size: 62px;
+}
+
+#div-grafico2 h1 {
+    color: #86b721;
+    box-shadow: #727a72;
+    font-family: 'mariposa', Times, serif;
+    font-size: 62px;
+}   
+
+#de-ate {
+    color: aliceblue;
+}
+
+#filter-section input[type="date"]:focus {
+    outline-color: #86b721;
+    /* Cor verde para combinar com o resto do design */
+    outline-width: 2px;
+    /* Largura da borda */
+    outline-style: solid;
+    /* Estilo sólido para a borda */
+    border-color: #86b721;
+    /* Também ajusta a cor da borda do input */
+}
+
+
+
+.grafico{
+    margin: 0px 0px 0px 200px;
+   /* padding-left: 200px;*/
+    width: 1000px;
+    height: 400px;
+    padding-top: 70px;
+
+}
+
+
+
+.list{
+    color: #ffffff;
+    padding: 20px;
+}
+
+#statusChart {
+    width: 100%;
+    height: 400px; /* Ajuste conforme necessário */
+}
+
+/* Estilos para o gráfico */
+.grafico, #statusChart {
+    width: 90%; /* Ajusta a largura para ocupar a maior parte do container */
+    height: 50vh; /* Usa altura relativa ao viewport */
+    max-width: 1000px; /* Limita a largura máxima */
+    margin: 0 auto; /* Centraliza o gráfico */
+}
+
+/* Media Queries para telas menores */
+@media (max-width: 768px) {
+    .grafico, #statusChart {
+        width: 100%; /* Em telas pequenas, ocupa 100% da largura */
+        height: 40vh; /* Reduz um pouco a altura */
+    }
+}
+
+@media (max-width: 480px) {
+    .grafico, #statusChart {
+        height: 30vh; /* Altura menor para telas muito pequenas */
+    }
+}
+
+#curve_chart {
+    width: 100%;
+    height: 50vh; /* Altura responsiva em relação ao viewport */
+    max-height: 500px; /* Altura máxima para telas maiores */
+}
