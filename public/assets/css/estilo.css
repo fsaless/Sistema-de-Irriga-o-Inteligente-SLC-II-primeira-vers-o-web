@@ -261,3 +261,36 @@ body {
     color: #ffffff !important;         /* Garante a aplicação da cor do texto */
     
 }
+
+
+/*Tela Cafastro Usuario*/
+
+/* Ajuste da borda dos inputs */
+.form-control.custom-border {
+    border-color: rgb(139, 195, 74);
+}
+
+/* Cor e efeito no botão */
+.btn-success {
+    background-color: #8bc34a;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #418d44;
+}
+
+/* Fonte personalizada */
+@font-face {
+    font-family: 'mariposa';
+    src: url('../fonts/TT Chocolates Trial Light.otf') format('opentype');
+}
+
+.text-success {
+    font-family: 'mariposa', Times, serif;
+}
+
+
+
+
+
