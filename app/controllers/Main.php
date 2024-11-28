@@ -1,27 +1,43 @@
 <?php
 
 namespace pa\Controllers;
+
 use pa\Controllers\BaseController;
 
 class Main extends BaseController
 {
-    public function index(){
-       
+    public function index()
+    {
+
         $this->view('layouts/html_header');
 
-        //PAGINA DE CADASTRO
-        $this->view('html_cadastro');
+        // PAGINA DE CADASTRO OK
+        // $this->view('html_cadastro');
+
+        // PAGINA DE LOGIN OK
+        // $this->view('html_login');
+        // $this->view('html_sobre');
+        
+        $this->view('html_contatos');
+
+        // CONFIGURAR WIFI
+        // $this->view('html_config_wifi');
 
 
 
-        /* PAGINA COM GRAFICOS */
+        // TELA PRINCIPAL(Sem login)
+        // $this->view('html_main_banner');
+        // $this->view('html_slide');
+
+
+        // PAGINA COM GRAFICOS 
         // $this->view('html_banner');
         // $this->view('html_graficos');
         // $this->view('html_status');
 
-        // /* PAGINA DE LOGIN */
-        // $this->view('html_login');
+        //  FOOTER
+        // $this->view('footer');
 
-        $this->view('layouts/html_header');
+        $this->view('layouts/html_footer');
     }
 }

@@ -18,8 +18,8 @@
                 <input type="submit" value="filtrar" class="botao-filtrar">
             </div>
 
-            <div id="curve_chart" style="width: 100%; height: 500px"></div>
-        </div>
+            <div class="grafic" id="curve_chart" style="width: 100%; height: 500px;"></div>
+            </div>
     </section>
 
     <!-- Chart.js -->

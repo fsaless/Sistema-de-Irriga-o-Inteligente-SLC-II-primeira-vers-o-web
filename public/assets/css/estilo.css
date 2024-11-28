@@ -6,6 +6,7 @@ body {
     height: 100%;
     /* Garantir que o body e o html ocupem toda a altura da tela */
     font-family: Arial, sans-serif;
+    background-color: #DFF0D8;
 }
 
 /* Fonte personalizada */
@@ -26,7 +27,7 @@ body {
     background-position: center;
     color: white;
     text-align: center;
-    padding: 250px 0;
+    padding: 25px 0; /*muda a altura do humburguer e logo para o topo
     /* Padding interno */
     overflow: hidden;
     height: 100vh;
@@ -155,7 +156,7 @@ body {
 }
 
 /* Estilo de texto centralizado */
-.text-center {
+.text-style {
     color: #8bc34a;
     font-size: 30px;
     font-family: 'mariposa', Times, serif;
@@ -234,7 +235,7 @@ body {
 }
 
 .body-login-img{
-
+    
     margin: 0;
     padding: 0;
     position: relative;
@@ -243,23 +244,23 @@ body {
     background-position: center;
     color: white;
     text-align: center;
- 
+    
     /* Padding interno */
     overflow: hidden;
     height: 100vh;
     /* Ocupa toda a altura da tela */
-
+    
 }
 
 .card-content {
     white-space: nowrap; /* Impede a quebra de linha */
     text-align: center;  /* Mantém o texto centralizado */
-  }
+}
 
   .color-card {
-    background-color: #8bc34a !important; /* Garante a aplicação da cor de fundo */
-    color: #ffffff !important;         /* Garante a aplicação da cor do texto */
-    
+      background-color: #8bc34a !important; /* Garante a aplicação da cor de fundo */
+      color: #ffffff !important;         /* Garante a aplicação da cor do texto */
+    font-family: 'mariposa', Times, serif;
 }
 
 
@@ -290,7 +291,126 @@ body {
     font-family: 'mariposa', Times, serif;
 }
 
+/* Color Humburguer*/
+.color-burguer {
+    background-color: #8bc34a !important; /* Garante a aplicação da cor de fundo */
+    color: #ffffff !important;         /* Garante a aplicação da cor do texto */
+    font-family: 'mariposa', Times, serif;
+}
+.color-burguer:hover {
+    background-color: #418d44 !important; /* Garante a aplicação da cor de fundo */
+    color: #ffffff !important;         /* Garante a aplicação da cor do texto */
+    font-family: 'mariposa', Times, serif;
+}
 
 
+/* grafico borda redonda */
+.grafic {
+    border-radius: 20px; /* Ajuste o valor para o arredondamento desejado */
+    overflow: hidden; /* Garante que o conteúdo interno respeite o border-radius */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Adiciona uma sombra suave (opcional) */
+}
 
+
+.hover-text{
+    color: #8bc34a;
+}
+.hover-text:hover {
+    color: #418d44; /* Cor primária */
+    text-decoration: underline; /* Adiciona sublinhado */
+}
+
+/* BTN OUTLINE */
+
+.botao-custom {
+
+    color: #8bc34a !important; /* Cor do texto */
+    border-color: #8bc34a !important; /* Cor da borda */
+    border-width: 3px !important; /* Largura consistente da borda */
+
+}
+
+.botao-custom:hover {
+    color: #fff !important; /* Cor do texto ao passar o mouse */
+    background-color: #8bc34a !important; /* Cor de fundo ao passar o mouse */
+    border-color: #8bc34a !important; /* Cor da borda ao passar o mouse */
+}
+
+/*  Cor do texto do footer*/
+.barra-footer{
+    color: #ffffff;
+    border: none;
+    text-decoration: none;
+}
+.barra-footer:hover{
+    color: #807a7a;
+    border: none;
+    text-decoration: none;
+   
+}
+
+/* IMGAGEM SLIDE */
+.img-custom {
+    border-radius: 20px; /* Deixa os cantos arredondados */
+    box-shadow: 0 12px 24px 8px rgba(0, 0, 0, 0.2);
+    border: none; /* Remove qualquer borda */
+}
+/* COR TEXTO SLIDE... */
+.color-texto { /* Garante a aplicação da cor de fundo */
+    color: #8bc34a !important;         /* Garante a aplicação da cor do texto */
+  font-family: 'mariposa', Times, serif;
+}
+.bg-sobre{
+    background-color: #DFF0D8;
+    color: #000000;
+}
+
+.contact-card {
+    background-color: #28a745; /* Verde */
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px; /* Limita o tamanho do formulário */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Foco nos inputs */
+.form-control:focus {
+    box-shadow: none;
+    border-color: #218838;
+}
+
+/* Estilo do botão */
+.btn-custom {
+    background-color: #218838;
+    color: white;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #19692c;
+}
+
+/* Contato */
+
+.form-container{
+    max-width: 400px;
+    padding: 1rem;
+
+}
+
+.form-control:focus {
+    border-color: #28a745 !important; /* Exemplo: verde */
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25) !important; /* Exemplo: sombra verde */
+}
+
+.bg-light {
+    background-color: #f8f9fa; /* Cor de fundo clara */
+    border-radius: 16px; /* Borda arredondada para o contêiner */
+    box-shadow: 0 0 1rem 1rem rgba(0, 0, 0, 0.2); /* Sombra projetada */
+    padding: 40px; /* Espaçamento interno */
+    max-width: 500px; /* Largura máxima do contêiner */
+    margin: 50px auto; /* Centraliza na página e dá margem superior/inferior */
+}
 
